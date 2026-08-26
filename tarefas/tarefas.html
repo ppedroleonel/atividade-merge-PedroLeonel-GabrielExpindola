@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarefas</title>
+    <link rel="stylesheet" href="tarefas.css">
+</head>
+
+<body>
+<header class="header">
+        <div class="container header-content">
+            <h1 class="logo">DevTasks</h1>
+
+            <nav class="nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="tarefas.html" class="active">Tarefas</a>
+                <a href="usuarios.html" class="active">Usuarios</a>
+            </nav>  
+        </div>
+    </header>
+
+    <div class="tarefas">
+        <h2>Preencha suas tarefas</h2>
+
+        <form>
+            <label for="adicionar-tarefa">Nova tarefa:</label>
+            <input type="text" id="adicionar-tarefa">
+            <button>Adicionar tarefa</button>
+            
+            <div class="selecione-tarefas">
+                <h2>Tarefas:</h2> 
+                <div class="git">
+                <input type="checkbox" id="git">
+                <label for="git">Estudar GIT</label>
+                </div>
+                <div class="exercicio">
+                <input type="checkbox" id="exercicio">
+                <label for="exercicio">Fazer exercicios</label>
+                </div>
+
+                <div class="pull-request">
+                <input type="checkbox" id="pull-request">
+                <label for="pull-request">Revisar Pull Request</label>
+                </div>
+
+            </div>
+        </form>
+    </div>
+
+     <footer class="footer">
+        <div class="container">
+            <p>
+                &copy; 2026 DevTasks. Projeto desenvolvido para fins educacionais.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
