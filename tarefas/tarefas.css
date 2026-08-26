@@ -78,12 +78,14 @@ button {
 }
 
 .tarefas {
-    margin: 70px;
-    flex: 1;
+    margin: 70px auto 0;
+    width: min(1100px, 90%);
+    text-align: center;
 }
 
 .selecione-tarefas {
-    margin-top: 30px;
+    width: min(1100px, 90%);
+    margin: 30px auto;
 }
 
 
@@ -103,4 +105,3 @@ button {
 
     font-size: 0.9rem;
 }
-
